@@ -10,6 +10,8 @@ Currently building **Minotauris** — an extensible application built around an 
 
 The goal is simple: **the software shouldn't decide its limits for you.**
 
+The first public example is the [Minotauris extension starter](https://github.com/RickyFFYT/minotauris-extension-starter): a minimal extension with a view, one MCP tool and one skill.
+
 Outside of software, I'm studying **Civil Engineering** while learning entrepreneurship, product development, and how real companies are built.
 
 ### What I work with
